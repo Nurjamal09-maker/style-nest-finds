@@ -3,5 +3,6 @@
   destination = "public"
 
 [[kv_namespaces]]
-  binding = "PRODUCTS_KV"
-  id = "REPLACE_WITH_YOUR_KV_ID"
+  binding = "KV"
+  id = "329d6de9e7ef48a19898259ee3639438"
+
