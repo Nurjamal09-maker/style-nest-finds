@@ -1,0 +1,7 @@
+[build]
+  command = ""
+  destination = "public"
+
+[[kv_namespaces]]
+  binding = "PRODUCTS_KV"
+  id = "REPLACE_WITH_YOUR_KV_ID"

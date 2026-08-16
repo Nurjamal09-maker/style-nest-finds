@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>StyleNestFinds — Handpicked Affiliate Finds</title>
+  <meta name="description" content="Curated fashion and lifestyle picks with the best price found, updated regularly."/>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%97%86%3C/text%3E%3C/svg%3E"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/css/style.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-icon">&#9670;</div>
+        Style<span class="brand-accent">Nest</span>Finds
+      </div>
+      <div class="search-wrap">
+        <svg width="15" height="15" fill="none" stroke="#f4f1ea" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        <input id="searchInput" type="search" placeholder="Search watches, sarees, bags…" aria-label="Search products"/>
+      </div>
+      <span class="header-badge">Amazon India Picks</span>
+    </div>
+  </header>
+
+  <section class="hero-banner">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-pattern" aria-hidden="true"></div>
+    <div class="hero-content">
+      <div class="hero-left">
+        <div class="hero-tag"><span></span>Updated weekly</div>
+        <h1 class="hero-title">Curated finds,<br><em>best prices</em> found<br>for you.</h1>
+        <p class="hero-sub">Every product here is something I actually researched. Tap Shop Now — you'll land directly on the product page.</p>
+        <div class="hero-stats">
+          <div><div class="stat-num" id="statCount">–</div><div class="stat-label">Products listed</div></div>
+          <div><div class="stat-num" id="statCats">–</div><div class="stat-label">Categories</div></div>
+          <div><div class="stat-num" id="statLow">–</div><div class="stat-label">Lowest pick</div></div>
+        </div>
+      </div>
+      <div class="hero-right" id="heroCards"></div>
+    </div>
+  </section>
+
+  <div class="block-divider" aria-hidden="true"></div>
+
+  <div class="pills-section">
+    <div class="pills-label">Browse by category</div>
+    <nav class="pills-row" id="categoryPills" aria-label="Filter by category"></nav>
+  </div>
+
+  <div class="section-head">
+    <h2 class="section-title" id="sectionTitle">All Products</h2>
+    <span class="result-count" id="resultCount"></span>
+  </div>
+
+  <div class="grid-wrap">
+    <div id="productGrid" class="product-grid" aria-live="polite"></div>
+    <div id="emptyState" class="empty-state" hidden>
+      <div class="empty-icon">🔍</div>
+      <h3>No products found</h3>
+      <p>Try a different search term or category.</p>
+    </div>
+    <div id="loadError" class="empty-state" hidden>
+      <div class="empty-icon">⚠️</div>
+      <h3>Couldn't load products</h3>
+      <p>Refresh the page to try again.</p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="block-divider" aria-hidden="true"></div>
+    <div class="footer-inner">
+      <div class="footer-brand">Style<span>Nest</span>Finds</div>
+      <p class="footer-disc">Affiliate disclosure: some links on this page are affiliate links. If you buy through them, I may earn a small commission at no extra cost to you.</p>
+      <p class="footer-fine">&copy; <span id="year"></span> StyleNestFinds</p>
+    </div>
+  </footer>
+  <script src="/js/main.js"></script>
+</body>
+</html>
