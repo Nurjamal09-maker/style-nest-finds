@@ -20,7 +20,7 @@ export async function onRequest(context) {
   // ---- GET: Return product list ----
   if (request.method === 'GET') {
     try {
-      const data = await env.PRODUCTS_KV.get('products', { type: 'json' });
+      const data = await env.KV_BINDING.get('products', { type: 'json' });
       const products = data || [];
       return new Response(JSON.stringify(products), {
         status: 200,
@@ -69,7 +69,7 @@ export async function onRequest(context) {
       });
     }
 
-    await env.PRODUCTS_KV.put('products', JSON.stringify(body.products));
+    await env.KV_BINDING.put('products', JSON.stringify(body.products));
 
     return new Response(
       JSON.stringify({ success: true, count: body.products.length }),
