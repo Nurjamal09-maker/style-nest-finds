@@ -3,6 +3,5 @@
   destination = "public"
 
 [[kv_namespaces]]
-  binding = "KV"
-  id = "329d6de9e7ef48a19898259ee3639438"
-
+binding = "KV_BINDING"
+id = "2a47a4a81f154aa99485fc7c0767e589"
